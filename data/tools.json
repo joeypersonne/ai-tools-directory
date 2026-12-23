@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T13:46:52+00:00",
+    "lastUpdated": "2026-12-23T13:28:53+00:00",
     "version": 1
   },
   "tools": [
@@ -2382,7 +2382,7 @@
       "pricing": "free",
       "dateAdded": "2026-07-05",
       "popularity": 37,
-      "trendingScore": 2,
+      "trendingScore": 1,
       "source": "huggingface"
     },
     {
@@ -2412,7 +2412,7 @@
       "pricing": "free",
       "dateAdded": "2026-07-05",
       "popularity": 37,
-      "trendingScore": 75,
+      "trendingScore": 63,
       "source": "huggingface"
     },
     {
@@ -2757,7 +2757,7 @@
       "pricing": "free",
       "dateAdded": "2026-07-05",
       "popularity": 22,
-      "trendingScore": 11,
+      "trendingScore": 9,
       "source": "huggingface"
     },
     {
@@ -4362,7 +4362,7 @@
       "pricing": "free",
       "dateAdded": "2026-07-25",
       "popularity": 22,
-      "trendingScore": 15,
+      "trendingScore": 12,
       "source": "huggingface"
     },
     {
@@ -6057,7 +6057,7 @@
       "pricing": "free",
       "dateAdded": "2026-08-18",
       "popularity": 22,
-      "trendingScore": 62,
+      "trendingScore": 71,
       "source": "huggingface"
     },
     {
@@ -6432,7 +6432,7 @@
       "pricing": "free",
       "dateAdded": "2026-08-25",
       "popularity": 22,
-      "trendingScore": 11,
+      "trendingScore": 9,
       "source": "huggingface"
     },
     {
@@ -6852,7 +6852,7 @@
       "pricing": "free",
       "dateAdded": "2026-09-02",
       "popularity": 25,
-      "trendingScore": 27,
+      "trendingScore": 32,
       "source": "huggingface"
     },
     {
@@ -7947,7 +7947,7 @@
       "pricing": "free",
       "dateAdded": "2026-09-21",
       "popularity": 23,
-      "trendingScore": 1,
+      "trendingScore": 0,
       "source": "huggingface"
     },
     {
@@ -9387,7 +9387,7 @@
       "pricing": "free",
       "dateAdded": "2026-10-16",
       "popularity": 24,
-      "trendingScore": 29,
+      "trendingScore": 24,
       "source": "github"
     },
     {
@@ -9807,7 +9807,7 @@
       "pricing": "free",
       "dateAdded": "2026-10-23",
       "popularity": 23,
-      "trendingScore": 8,
+      "trendingScore": 6,
       "source": "huggingface"
     },
     {
@@ -10182,7 +10182,7 @@
       "pricing": "free",
       "dateAdded": "2026-10-31",
       "popularity": 26,
-      "trendingScore": 46,
+      "trendingScore": 39,
       "source": "huggingface"
     },
     {
@@ -10632,7 +10632,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-06",
       "popularity": 37,
-      "trendingScore": 8,
+      "trendingScore": 6,
       "source": "huggingface"
     },
     {
@@ -11037,7 +11037,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-13",
       "popularity": 22,
-      "trendingScore": 22,
+      "trendingScore": 18,
       "source": "huggingface"
     },
     {
@@ -11352,7 +11352,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-16",
       "popularity": 24,
-      "trendingScore": 4,
+      "trendingScore": 3,
       "source": "github"
     },
     {
@@ -11367,7 +11367,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-16",
       "popularity": 24,
-      "trendingScore": 2,
+      "trendingScore": 1,
       "source": "github"
     },
     {
@@ -11382,7 +11382,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-16",
       "popularity": 24,
-      "trendingScore": 4,
+      "trendingScore": 3,
       "source": "github"
     },
     {
@@ -11412,7 +11412,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-16",
       "popularity": 24,
-      "trendingScore": 21,
+      "trendingScore": 17,
       "source": "github"
     },
     {
@@ -11637,7 +11637,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-22",
       "popularity": 40,
-      "trendingScore": 5,
+      "trendingScore": 4,
       "source": "github"
     },
     {
@@ -11697,7 +11697,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-24",
       "popularity": 37,
-      "trendingScore": 1,
+      "trendingScore": 0,
       "source": "huggingface"
     },
     {
@@ -11817,7 +11817,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-26",
       "popularity": 34,
-      "trendingScore": 17,
+      "trendingScore": 14,
       "source": "github"
     },
     {
@@ -11847,7 +11847,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-27",
       "popularity": 24,
-      "trendingScore": 5,
+      "trendingScore": 4,
       "source": "github"
     },
     {
@@ -11862,7 +11862,7 @@
       "pricing": "free",
       "dateAdded": "2026-11-27",
       "popularity": 24,
-      "trendingScore": 12,
+      "trendingScore": 10,
       "source": "huggingface"
     },
     {
@@ -11997,7 +11997,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-02",
       "popularity": 45,
-      "trendingScore": 5,
+      "trendingScore": 4,
       "source": "hackernews"
     },
     {
@@ -12012,7 +12012,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-02",
       "popularity": 34,
-      "trendingScore": 4,
+      "trendingScore": 3,
       "source": "hackernews"
     },
     {
@@ -12027,7 +12027,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-02",
       "popularity": 24,
-      "trendingScore": 53,
+      "trendingScore": 45,
       "source": "huggingface"
     },
     {
@@ -12072,7 +12072,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-03",
       "popularity": 27,
-      "trendingScore": 18,
+      "trendingScore": 15,
       "source": "huggingface"
     },
     {
@@ -12102,7 +12102,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-03",
       "popularity": 23,
-      "trendingScore": 13,
+      "trendingScore": 11,
       "source": "huggingface"
     },
     {
@@ -12132,7 +12132,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-03",
       "popularity": 22,
-      "trendingScore": 10,
+      "trendingScore": 8,
       "source": "github"
     },
     {
@@ -12147,7 +12147,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-03",
       "popularity": 22,
-      "trendingScore": 8,
+      "trendingScore": 6,
       "source": "github"
     },
     {
@@ -12162,7 +12162,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-04",
       "popularity": 23,
-      "trendingScore": 1,
+      "trendingScore": 0,
       "source": "huggingface"
     },
     {
@@ -12192,7 +12192,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-04",
       "popularity": 22,
-      "trendingScore": 18,
+      "trendingScore": 15,
       "source": "github"
     },
     {
@@ -12207,7 +12207,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-05",
       "popularity": 42,
-      "trendingScore": 19,
+      "trendingScore": 16,
       "source": "github"
     },
     {
@@ -12222,7 +12222,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-05",
       "popularity": 28,
-      "trendingScore": 4,
+      "trendingScore": 3,
       "source": "hackernews"
     },
     {
@@ -12237,7 +12237,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-05",
       "popularity": 28,
-      "trendingScore": 2,
+      "trendingScore": 1,
       "source": "hackernews"
     },
     {
@@ -12267,7 +12267,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-06",
       "popularity": 27,
-      "trendingScore": 4,
+      "trendingScore": 3,
       "source": "hackernews"
     },
     {
@@ -12297,7 +12297,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-07",
       "popularity": 28,
-      "trendingScore": 5,
+      "trendingScore": 4,
       "source": "hackernews"
     },
     {
@@ -12312,7 +12312,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-07",
       "popularity": 23,
-      "trendingScore": 44,
+      "trendingScore": 45,
       "source": "github"
     },
     {
@@ -12357,7 +12357,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-07",
       "popularity": 22,
-      "trendingScore": 7,
+      "trendingScore": 5,
       "source": "github"
     },
     {
@@ -12402,7 +12402,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-08",
       "popularity": 22,
-      "trendingScore": 18,
+      "trendingScore": 15,
       "source": "github"
     },
     {
@@ -12447,7 +12447,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-08",
       "popularity": 22,
-      "trendingScore": 14,
+      "trendingScore": 11,
       "source": "huggingface"
     },
     {
@@ -12462,7 +12462,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-08",
       "popularity": 22,
-      "trendingScore": 3,
+      "trendingScore": 2,
       "source": "huggingface"
     },
     {
@@ -12477,7 +12477,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-09",
       "popularity": 33,
-      "trendingScore": 8,
+      "trendingScore": 6,
       "source": "huggingface"
     },
     {
@@ -12492,7 +12492,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-09",
       "popularity": 32,
-      "trendingScore": 15,
+      "trendingScore": 12,
       "source": "hackernews"
     },
     {
@@ -12552,7 +12552,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-11",
       "popularity": 24,
-      "trendingScore": 10,
+      "trendingScore": 8,
       "source": "huggingface"
     },
     {
@@ -12567,7 +12567,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-11",
       "popularity": 24,
-      "trendingScore": 10,
+      "trendingScore": 8,
       "source": "huggingface"
     },
     {
@@ -12597,7 +12597,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-11",
       "popularity": 22,
-      "trendingScore": 22,
+      "trendingScore": 18,
       "source": "github"
     },
     {
@@ -12612,7 +12612,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-11",
       "popularity": 22,
-      "trendingScore": 6,
+      "trendingScore": 5,
       "source": "github"
     },
     {
@@ -12627,7 +12627,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-12",
       "popularity": 43,
-      "trendingScore": 51,
+      "trendingScore": 43,
       "source": "hackernews"
     },
     {
@@ -12657,7 +12657,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-12",
       "popularity": 25,
-      "trendingScore": 1,
+      "trendingScore": 0,
       "source": "huggingface"
     },
     {
@@ -12672,7 +12672,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-13",
       "popularity": 30,
-      "trendingScore": 22,
+      "trendingScore": 18,
       "source": "huggingface"
     },
     {
@@ -12687,7 +12687,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-13",
       "popularity": 24,
-      "trendingScore": 4,
+      "trendingScore": 3,
       "source": "huggingface"
     },
     {
@@ -12702,7 +12702,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-13",
       "popularity": 23,
-      "trendingScore": 49,
+      "trendingScore": 52,
       "source": "huggingface"
     },
     {
@@ -12717,7 +12717,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-13",
       "popularity": 22,
-      "trendingScore": 26,
+      "trendingScore": 27,
       "source": "github"
     },
     {
@@ -12732,7 +12732,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-15",
       "popularity": 26,
-      "trendingScore": 5,
+      "trendingScore": 4,
       "source": "hackernews"
     },
     {
@@ -12747,7 +12747,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-15",
       "popularity": 25,
-      "trendingScore": 68,
+      "trendingScore": 70,
       "source": "github"
     },
     {
@@ -12762,7 +12762,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-15",
       "popularity": 23,
-      "trendingScore": 4,
+      "trendingScore": 3,
       "source": "huggingface"
     },
     {
@@ -12777,7 +12777,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-15",
       "popularity": 22,
-      "trendingScore": 9,
+      "trendingScore": 7,
       "source": "github"
     },
     {
@@ -12792,7 +12792,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-15",
       "popularity": 22,
-      "trendingScore": 9,
+      "trendingScore": 7,
       "source": "github"
     },
     {
@@ -12807,7 +12807,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-15",
       "popularity": 22,
-      "trendingScore": 26,
+      "trendingScore": 29,
       "source": "github"
     },
     {
@@ -12822,7 +12822,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-15",
       "popularity": 22,
-      "trendingScore": 25,
+      "trendingScore": 26,
       "source": "github"
     },
     {
@@ -12837,7 +12837,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-15",
       "popularity": 22,
-      "trendingScore": 6,
+      "trendingScore": 5,
       "source": "github"
     },
     {
@@ -12867,7 +12867,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-16",
       "popularity": 21,
-      "trendingScore": 23,
+      "trendingScore": 24,
       "source": "github"
     },
     {
@@ -12882,7 +12882,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-16",
       "popularity": 21,
-      "trendingScore": 23,
+      "trendingScore": 24,
       "source": "github"
     },
     {
@@ -12897,7 +12897,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-16",
       "popularity": 21,
-      "trendingScore": 24,
+      "trendingScore": 25,
       "source": "github"
     },
     {
@@ -12912,7 +12912,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-16",
       "popularity": 21,
-      "trendingScore": 24,
+      "trendingScore": 25,
       "source": "github"
     },
     {
@@ -12927,7 +12927,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-16",
       "popularity": 21,
-      "trendingScore": 14,
+      "trendingScore": 11,
       "source": "github"
     },
     {
@@ -12957,7 +12957,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-16",
       "popularity": 29,
-      "trendingScore": 27,
+      "trendingScore": 22,
       "source": "huggingface"
     },
     {
@@ -12972,7 +12972,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-16",
       "popularity": 28,
-      "trendingScore": 47,
+      "trendingScore": 39,
       "source": "hackernews"
     },
     {
@@ -12987,7 +12987,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-16",
       "popularity": 21,
-      "trendingScore": 17,
+      "trendingScore": 19,
       "source": "github"
     },
     {
@@ -13017,7 +13017,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-17",
       "popularity": 23,
-      "trendingScore": 43,
+      "trendingScore": 54,
       "source": "huggingface"
     },
     {
@@ -13032,7 +13032,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-17",
       "popularity": 22,
-      "trendingScore": 7,
+      "trendingScore": 5,
       "source": "huggingface"
     },
     {
@@ -13047,7 +13047,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-17",
       "popularity": 21,
-      "trendingScore": 44,
+      "trendingScore": 47,
       "source": "github"
     },
     {
@@ -13062,7 +13062,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-17",
       "popularity": 21,
-      "trendingScore": 16,
+      "trendingScore": 18,
       "source": "github"
     },
     {
@@ -13077,7 +13077,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-17",
       "popularity": 21,
-      "trendingScore": 16,
+      "trendingScore": 18,
       "source": "github"
     },
     {
@@ -13107,7 +13107,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-18",
       "popularity": 22,
-      "trendingScore": 22,
+      "trendingScore": 23,
       "source": "github"
     },
     {
@@ -13122,7 +13122,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-18",
       "popularity": 22,
-      "trendingScore": 22,
+      "trendingScore": 23,
       "source": "huggingface"
     },
     {
@@ -13137,7 +13137,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-18",
       "popularity": 22,
-      "trendingScore": 22,
+      "trendingScore": 25,
       "source": "huggingface"
     },
     {
@@ -13152,7 +13152,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-19",
       "popularity": 31,
-      "trendingScore": 38,
+      "trendingScore": 32,
       "source": "huggingface"
     },
     {
@@ -13167,7 +13167,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-19",
       "popularity": 23,
-      "trendingScore": 16,
+      "trendingScore": 13,
       "source": "huggingface"
     },
     {
@@ -13182,7 +13182,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-19",
       "popularity": 21,
-      "trendingScore": 18,
+      "trendingScore": 20,
       "source": "github"
     },
     {
@@ -13197,7 +13197,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-19",
       "popularity": 21,
-      "trendingScore": 16,
+      "trendingScore": 18,
       "source": "github"
     },
     {
@@ -13212,7 +13212,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-19",
       "popularity": 21,
-      "trendingScore": 22,
+      "trendingScore": 23,
       "source": "github"
     },
     {
@@ -13227,7 +13227,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-20",
       "popularity": 28,
-      "trendingScore": 39,
+      "trendingScore": 40,
       "source": "hackernews"
     },
     {
@@ -13242,7 +13242,7 @@
       "pricing": "unknown",
       "dateAdded": "2026-12-20",
       "popularity": 26,
-      "trendingScore": 33,
+      "trendingScore": 34,
       "source": "hackernews"
     },
     {
@@ -13257,7 +13257,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-20",
       "popularity": 21,
-      "trendingScore": 15,
+      "trendingScore": 12,
       "source": "github"
     },
     {
@@ -13272,7 +13272,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-21",
       "popularity": 26,
-      "trendingScore": 22,
+      "trendingScore": 18,
       "source": "github"
     },
     {
@@ -13287,7 +13287,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-21",
       "popularity": 23,
-      "trendingScore": 12,
+      "trendingScore": 10,
       "source": "github"
     },
     {
@@ -13302,7 +13302,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-21",
       "popularity": 23,
-      "trendingScore": 12,
+      "trendingScore": 10,
       "source": "huggingface"
     },
     {
@@ -13317,7 +13317,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-21",
       "popularity": 23,
-      "trendingScore": 10,
+      "trendingScore": 8,
       "source": "github"
     },
     {
@@ -13332,7 +13332,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-21",
       "popularity": 23,
-      "trendingScore": 10,
+      "trendingScore": 8,
       "source": "github"
     },
     {
@@ -13347,7 +13347,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-21",
       "popularity": 22,
-      "trendingScore": 38,
+      "trendingScore": 41,
       "source": "huggingface"
     },
     {
@@ -13362,7 +13362,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-21",
       "popularity": 22,
-      "trendingScore": 17,
+      "trendingScore": 19,
       "source": "huggingface"
     },
     {
@@ -13377,7 +13377,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-21",
       "popularity": 22,
-      "trendingScore": 8,
+      "trendingScore": 6,
       "source": "huggingface"
     },
     {
@@ -13392,7 +13392,7 @@
       "pricing": "free",
       "dateAdded": "2026-12-21",
       "popularity": 21,
-      "trendingScore": 13,
+      "trendingScore": 16,
       "source": "github"
     },
     {
@@ -13407,8 +13407,98 @@
       "pricing": "free",
       "dateAdded": "2026-12-22",
       "popularity": 23,
-      "trendingScore": 12,
+      "trendingScore": 18,
       "source": "huggingface"
+    },
+    {
+      "id": "best-youtube-transcript",
+      "name": "Best Youtube Transcript",
+      "url": "https://huggingface.co/spaces/Lynote/best-youtube-transcript",
+      "description": "Trending Hugging Face Space by Lynote — try it live in the browser.",
+      "category": "Productivity",
+      "tags": [
+        "huggingface"
+      ],
+      "pricing": "free",
+      "dateAdded": "2026-12-23",
+      "popularity": 36,
+      "trendingScore": 66,
+      "source": "huggingface"
+    },
+    {
+      "id": "minimax-h3-turbo-loras",
+      "name": "Minimax H3 Turbo Loras",
+      "url": "https://huggingface.co/spaces/AlexSinHF/MiniMax-H3-Turbo-Loras",
+      "description": "Trending Hugging Face Space by AlexSinHF — try it live in the browser.",
+      "category": "Chatbots & Assistants",
+      "tags": [
+        "huggingface"
+      ],
+      "pricing": "free",
+      "dateAdded": "2026-12-23",
+      "popularity": 24,
+      "trendingScore": 17,
+      "source": "huggingface"
+    },
+    {
+      "id": "redcat",
+      "name": "redcat",
+      "url": "https://github.com/aels/redcat",
+      "description": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only.",
+      "category": "Coding & Development",
+      "tags": [
+        "github"
+      ],
+      "pricing": "free",
+      "dateAdded": "2026-12-23",
+      "popularity": 23,
+      "trendingScore": 14,
+      "source": "github"
+    },
+    {
+      "id": "pi-h3ros",
+      "name": "Pi H3Ros",
+      "url": "https://huggingface.co/spaces/gabrielpor/pi-H3ROS",
+      "description": "Trending Hugging Face Space by gabrielpor — try it live in the browser.",
+      "category": "Chatbots & Assistants",
+      "tags": [
+        "huggingface"
+      ],
+      "pricing": "free",
+      "dateAdded": "2026-12-23",
+      "popularity": 22,
+      "trendingScore": 11,
+      "source": "huggingface"
+    },
+    {
+      "id": "ai-character",
+      "name": "ai-character",
+      "url": "https://hawerjamon.github.io/ai-character/",
+      "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
+      "category": "Audio & Music",
+      "tags": [
+        "github"
+      ],
+      "pricing": "free",
+      "dateAdded": "2026-12-23",
+      "popularity": 21,
+      "trendingScore": 7,
+      "source": "github"
+    },
+    {
+      "id": "noda",
+      "name": "noda",
+      "url": "https://woodui.com/noda/",
+      "description": "诺达画板 (Noda) — 纯 Swift 零依赖、零 Electron、本地优先的轻量 macOS 原生无限白板与架构画图工具，支持 AI Agent。Pure Swift, zero-Electron, local-first lightweight native macOS whiteboard & diagramming app with AI Ag",
+      "category": "Agents & Automation",
+      "tags": [
+        "github"
+      ],
+      "pricing": "free",
+      "dateAdded": "2026-12-23",
+      "popularity": 21,
+      "trendingScore": 6,
+      "source": "github"
     }
   ]
 }
